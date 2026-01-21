@@ -1,0 +1,5 @@
+.claude/
+rubyls
+static-ruby
+static-ruby-lsp
+test-analyze
